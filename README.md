@@ -2,7 +2,7 @@
 
 🎓 M.Tech Cyber Security Student
 🎓 B.E. Computer Engineering Graduate
-🛡 Aspiring Cyber Security Professional | Backend Developer | Cloud Security Enthusiast
+🛡 Aspiring Cyber Security Student | Backend Developer | Cloud Security Enthusiast
 
 ---
 
